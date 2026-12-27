@@ -1,0 +1,21 @@
+{
+  "brand": "Chillio",
+  "domain": "my-chillio.com",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Senior/Lead Operations Manager - Kiss My Apps",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-25T19:07:13.530Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

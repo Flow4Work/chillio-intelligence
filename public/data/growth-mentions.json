@@ -1,0 +1,626 @@
+{
+  "checkedAt": "2026-12-26",
+  "contentPages": [
+    [
+      "Chillio — Welcome landing (wellbeing framing, FAQ, contact, legal links)",
+      "칠리오 웰컴 랜딩(웰빙 프레이밍·FAQ·연락처·약관 링크)",
+      "https://my-chillio.com"
+    ],
+    [
+      "Funnel intro — \"Leave procrastination behind and unlock your full potential.\"",
+      "퍼널 인트로 — \"미루기를 버리고 잠재력을 깨우세요\"",
+      "https://my-chillio.com/main"
+    ],
+    [
+      "Alternative funnel domain (same funnel, Vaneform-tracked)",
+      "대체 퍼널 도메인(동일 퍼널, 베인폼 추적 도메인)",
+      "https://get-chillio.app"
+    ],
+    [
+      "Terms & Conditions (PDF, AppMomentum Inc, 24 April 2026)",
+      "이용약관 PDF(AppMomentum Inc, 2026-04-24)",
+      "https://my-chillio.com/pdfs/terms.pdf"
+    ],
+    [
+      "Privacy Policy (PDF, AppMomentum Inc, 23 April 2026)",
+      "개인정보처리방침 PDF(AppMomentum Inc, 2026-04-23)",
+      "https://my-chillio.com/pdfs/privacy.pdf"
+    ],
+    [
+      "Subscription and Refund Terms (PDF, AppMomentum Inc, 23 April 2026)",
+      "구독·환불 약관 PDF(AppMomentum Inc, 2026-04-23)",
+      "https://my-chillio.com/pdfs/refunds.pdf"
+    ],
+    [
+      "App Store listing — Chillio: Life Planner",
+      "앱스토어 등록 페이지 — Chillio: Life Planner",
+      "https://apps.apple.com/us/app/chillio-life-planner/id6748603301"
+    ],
+    [
+      "Google Play listing — Chillio: Life Planner",
+      "구글플레이 등록 페이지 — Chillio: Life Planner",
+      "https://play.google.com/store/apps/details?id=com.get.chi"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Finch",
+      "price": "In-app subscription (Finch Plus / Guardian); not published on finchcare.com",
+      "free": [
+        "Self-care pet app: completing daily self-care goals keeps a virtual finch happy; the closest analogue to Chillio's pet + habit loop (site claims 5.0 / 500k+ ratings).",
+        "자기돌봄 미션을 완료하면 가상 핀치새가 자라는 셀프케어 펫 앱. 칠리오의 \"펫+습관\" 구조와 가장 가깝다(사이트 주장 5.0점·50만+ 평가)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://finchcare.com/",
+      "note": [
+        "Self-care pet app: completing daily self-care goals keeps a virtual finch happy; the closest analogue to Chillio's pet + habit loop (site claims 5.0 / 500k+ ratings).",
+        "자기돌봄 미션을 완료하면 가상 핀치새가 자라는 셀프케어 펫 앱. 칠리오의 \"펫+습관\" 구조와 가장 가깝다(사이트 주장 5.0점·50만+ 평가)."
+      ]
+    },
+    {
+      "name": "The Fabulous",
+      "price": "In-app subscription; not published on thefabulous.co",
+      "free": [
+        "Behavioural-science daily routine and habit builder driven through its own paid web funnel (display + social heavy traffic mix).",
+        "행동과학 기반 데일리 루틴·습관 앱. 자체 웹 퍼널로 유입을 모은다(디스플레이·소셜 비중이 큼)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.thefabulous.co/",
+      "note": [
+        "Behavioural-science daily routine and habit builder driven through its own paid web funnel (display + social heavy traffic mix).",
+        "행동과학 기반 데일리 루틴·습관 앱. 자체 웹 퍼널로 유입을 모은다(디스플레이·소셜 비중이 큼)."
+      ]
+    },
+    {
+      "name": "Habitica",
+      "price": "Not verified (habitica.com/static/plans is script-rendered; no price retrieved)",
+      "free": [
+        "Gamified habit tracker that turns tasks into an RPG with avatars, parties and quests; mostly returning/direct traffic.",
+        "할 일을 RPG 퀘스트로 바꾸는 게이미피케이션 습관 트래커. 직접 방문 비중이 매우 높다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://habitica.com/static/plans",
+      "note": [
+        "Gamified habit tracker that turns tasks into an RPG with avatars, parties and quests; mostly returning/direct traffic.",
+        "할 일을 RPG 퀘스트로 바꾸는 게이미피케이션 습관 트래커. 직접 방문 비중이 매우 높다."
+      ]
+    },
+    {
+      "name": "Routinery",
+      "price": "Web planner sold as lifetime purchase (site banner: Lifetime 50% off); price not retrieved",
+      "free": [
+        "Step-by-step routine timer app (site claims 5M+ downloads) with a Korea-heavy audience and a paid web planner.",
+        "단계별 루틴 타이머 앱(사이트 주장 다운로드 500만+). 한국 비중이 높고 웹 플래너를 판매한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://routinery.app/",
+      "note": [
+        "Step-by-step routine timer app (site claims 5M+ downloads) with a Korea-heavy audience and a paid web planner.",
+        "단계별 루틴 타이머 앱(사이트 주장 다운로드 500만+). 한국 비중이 높고 웹 플래너를 판매한다."
+      ]
+    },
+    {
+      "name": "Structured",
+      "price": "Not published on site (free download, in-app Pro)",
+      "free": [
+        "Visual daily planner that merges tasks into one timeline (site claims 15M+ downloads, 500K+ pro users).",
+        "할 일을 하나의 타임라인으로 합쳐 보여주는 비주얼 데일리 플래너(사이트 주장 다운로드 1,500만+·유료 50만+)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://structured.app/",
+      "note": [
+        "Visual daily planner that merges tasks into one timeline (site claims 15M+ downloads, 500K+ pro users).",
+        "할 일을 하나의 타임라인으로 합쳐 보여주는 비주얼 데일리 플래너(사이트 주장 다운로드 1,500만+·유료 50만+)."
+      ]
+    },
+    {
+      "name": "Habitify",
+      "price": "$2.49/mo (billed annually); $59.99 lifetime",
+      "free": [
+        "Cross-platform habit tracker with a free tier, annual Premium and a one-time lifetime option.",
+        "무료 요금제와 연간 프리미엄, 평생 일회성 결제를 함께 파는 크로스플랫폼 습관 트래커."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://habitify.me/pricing",
+      "note": [
+        "Cross-platform habit tracker with a free tier, annual Premium and a one-time lifetime option.",
+        "무료 요금제와 연간 프리미엄, 평생 일회성 결제를 함께 파는 크로스플랫폼 습관 트래커."
+      ]
+    },
+    {
+      "name": "Streaks",
+      "price": "One-time purchase, no subscription (price not shown on site)",
+      "free": [
+        "Apple-only habit tracker and to-do list (site: 4.8, 67,000+ ratings; Apple Design Award winner).",
+        "애플 기기 전용 습관·할일 트래커(사이트: 4.8점·6.7만+ 평가, 애플 디자인 어워드 수상)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://streaksapp.com/",
+      "note": [
+        "Apple-only habit tracker and to-do list (site: 4.8, 67,000+ ratings; Apple Design Award winner).",
+        "애플 기기 전용 습관·할일 트래커(사이트: 4.8점·6.7만+ 평가, 애플 디자인 어워드 수상)."
+      ]
+    },
+    {
+      "name": "Forest",
+      "price": "Not retrieved",
+      "free": [
+        "Gamified focus app that grows a tree while you stay off your phone; adjacent to Chillio's gamified productivity angle rather than a habit tracker.",
+        "집중하는 동안 나무를 키우는 게이미피케이션 생산성 앱. 습관 트래커라기보다 칠리오의 게임화된 생산성 영역과 인접한 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.forestapp.cc/",
+      "note": [
+        "Gamified focus app that grows a tree while you stay off your phone; adjacent to Chillio's gamified productivity angle rather than a habit tracker.",
+        "집중하는 동안 나무를 키우는 게이미피케이션 생산성 앱. 습관 트래커라기보다 칠리오의 게임화된 생산성 영역과 인접한 경쟁자."
+      ]
+    },
+    {
+      "name": "Tody",
+      "price": "Free; Premium $9.99/yr; Premium+ from $2.08/mo ($25/yr Duo) to $6.67/mo ($80/yr Team)",
+      "free": [
+        "Cleaning schedule app that tracks what was cleaned and whose turn it is; directly overlaps Chillio's household-cleaning funnel (site claims 2,000,000+ downloads, 41,000+ ratings).",
+        "무엇을 언제 청소했는지, 누구 차례인지 추적하는 청소 스케줄 앱. 칠리오의 집안일 퍼널과 직접 겹친다(사이트 주장 다운로드 200만+·평가 4.1만+)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://todyapp.com/pricing",
+      "note": [
+        "Cleaning schedule app that tracks what was cleaned and whose turn it is; directly overlaps Chillio's household-cleaning funnel (site claims 2,000,000+ downloads, 41,000+ ratings).",
+        "무엇을 언제 청소했는지, 누구 차례인지 추적하는 청소 스케줄 앱. 칠리오의 집안일 퍼널과 직접 겹친다(사이트 주장 다운로드 200만+·평가 4.1만+)."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Chillio review: Why I deleted it a few months ago",
+        "Chillio review: Why I deleted it a few months ago"
+      ],
+      "url": "https://reddit.com/r/Reviews/comments/1vrnpll/chillio_review_why_i_deleted_it_a_few_months_ago/",
+      "note": [
+        "Reviewer dropped the web version but says the new mobile app, with an always-present phone app and a more useful AI assistant, changed the experience; commenters discuss hating to type in the app.",
+        "웹 버전은 접어 두었지만 새 모바일 앱은 늘 손에 들고 쓸 수 있고 AI 도우미가 더 유용해 경험이 달라졌다고 말한다. 댓글에서는 앱에 타이핑하는 게 싫다는 이야기가 나온다."
+      ]
+    },
+    {
+      "title": [
+        "Hoe maken jullie je huis schoon? (comment recommending Chillio)",
+        "Hoe maken jullie je huis schoon? (comment recommending Chillio)"
+      ],
+      "url": "https://reddit.com/r/nederlands/comments/1wbl06p/hoe_maken_jullie_je_huis_schoon/p9td4ce/",
+      "note": [
+        "A Dutch-language commenter answers a \"how do you keep your house clean\" thread by mentioning an ad for an app called Chillio that is supposed to help.",
+        "네덜란드어 댓글 작성자가 집 청소를 어떻게 하느냐는 글에, 도움을 준다는 Chillio라는 앱 광고를 봤다고 답한다."
+      ]
+    },
+    {
+      "title": [
+        "Warning: get-chillio-app",
+        "Warning: get-chillio-app"
+      ],
+      "url": "https://reddit.com/r/adhdwomen/comments/1u8h3v2/warning_getchillioapp/",
+      "note": [
+        "Before the window: says the product was a website of lessons and a Google Sheet rather than an app, and that a 30-day money-back promise was initially refused before a full refund.",
+        "기간 이전 글. 앱이 아니라 웹사이트 학습 모듈과 구글 시트라고 주장하며, 30일 환불 보장을 처음에는 거부당하다 전액 환불받았다고 말한다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "Trustpilot — Chillio",
+      "url": "https://www.trustpilot.com/review/my-chillio.com",
+      "kind": [
+        "Review profile (TrustScore 4.2, 3,673 reviews)",
+        "리뷰 프로필(트러스트스코어 4.2, 리뷰 3,673건)"
+      ]
+    },
+    {
+      "name": "App Store — Chillio: Life Planner",
+      "url": "https://apps.apple.com/us/app/chillio-life-planner/id6748603301",
+      "kind": [
+        "Official app listing (4.6★, 6.4K ratings)",
+        "공식 앱 등록 페이지(4.6★, 6.4천 평가)"
+      ]
+    },
+    {
+      "name": "Google Play — Chillio: Life Planner",
+      "url": "https://play.google.com/store/apps/details?id=com.get.chi",
+      "kind": [
+        "Official app listing (4.3★, 418 reviews, 10K+ downloads)",
+        "공식 앱 등록 페이지(4.3★, 리뷰 418개, 다운로드 1만+)"
+      ]
+    },
+    {
+      "name": "LinkedIn — Kiss My Apps (parent)",
+      "url": "https://www.linkedin.com/company/kiss-my-apps/",
+      "kind": [
+        "Parent company profile",
+        "모회사 프로필"
+      ]
+    },
+    {
+      "name": "Instagram — Kiss My Apps (parent)",
+      "url": "https://instagram.com/kissmyapps.tech",
+      "kind": [
+        "Parent company profile",
+        "모회사 프로필"
+      ]
+    },
+    {
+      "name": "Facebook — Kiss My Apps (parent)",
+      "url": "https://www.facebook.com/kissmyapps.tech",
+      "kind": [
+        "Parent company profile",
+        "모회사 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Send a billing reminder before the trial charge",
+        "체험 종료 전 결제 안내 보내기"
+      ],
+      "body": [
+        "A public Google Play review on the Chillio listing says the reviewer was charged a $79.99 subscription fee after trying to cancel, and the web paywall on my-chillio.com only shows the price after the 1-week trial. Billing confusion is a visible driver of refund requests and low-star reviews.",
+        "구글플레이 Chillio 리뷰에는 해지하려 했는데 $79.99 구독료가 청구됐다는 내용이 있고, my-chillio.com 웹 결제 화면은 1주 체험 이후 가격만 보여 줍니다. 결제 혼란이 환불 요청과 저별점 리뷰의 원인으로 보입니다."
+      ],
+      "hypothesis": [
+        "A reminder 24 hours before the trial converts, with the exact charge, the cancel steps and the 30-day money-back guarantee, cuts refund requests and one-star billing reviews without hurting paid conversion.",
+        "체험 종료 24시간 전에 정확한 결제 금액, 해지 방법, 30일 환불 보장을 안내하면 유료 전환을 해치지 않으면서 환불 요청과 1점 결제 리뷰가 줄어듭니다."
+      ],
+      "test": [
+        "Split new trial starts 50/50 for 4 weeks: one email plus one push with the charge details and cancel steps versus the current flow. Compare refund requests per 100 trial starts.",
+        "4주 동안 신규 체험 시작자를 50/50으로 나눠, 안내군에는 결제 금액과 해지 방법을 담은 이메일·푸시를 1회 발송하고 대조군은 현재 흐름을 유지합니다. 체험 시작 100건당 환불 요청 수를 비교합니다."
+      ],
+      "kpi": [
+        "Refund requests per 100 trial starts",
+        "체험 시작 100건당 환불 요청 수"
+      ],
+      "guardrail": [
+        "Trial-to-paid conversion must not fall by more than 2 percentage points",
+        "체험→유료 전환율 2%포인트 이상 하락 금지"
+      ],
+      "evidence": {
+        "audit": [
+          "billing-clarity",
+          "trial-price-disclosure"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "trust",
+          "support"
+        ],
+        "pages": [
+          1,
+          2
+        ],
+        "keywords": [
+          "chillio subscription",
+          "chillio cancel subscription",
+          "chillio refund"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Auto-triage billing tickets in n8n",
+        "n8n으로 결제 문의 자동 분류"
+      ],
+      "body": [
+        "Billing and refund questions are the most sensitive support contacts for a subscription app, and the support audit measures how long they wait today. Manual reading and routing of each ticket does not scale with subscriber growth.",
+        "결제·환불 문의는 구독 앱에서 가장 민감한 고객지원 접점이고, 고객지원 진단으로 현재 대기 시간을 측정합니다. 티켓을 하나씩 읽고 배분하는 수동 처리는 구독자 증가에 맞춰 확장되지 않습니다."
+      ],
+      "hypothesis": [
+        "n8n classification plus intent-matched macros cuts median first reply time on billing tickets by at least 30% with no drop in satisfaction.",
+        "n8n 의도 분류와 매크로를 붙이면 만족도 하락 없이 결제 티켓의 첫 응답 시간 중앙값이 30% 이상 줄어듭니다."
+      ],
+      "test": [
+        "For 3 weeks, route 50% of new billing and refund tickets through n8n triage with a suggested macro and keep 50% in the manual queue. Compare median first reply time.",
+        "3주 동안 신규 결제·환불 티켓의 50%는 n8n 분류와 추천 매크로를 거치게 하고 50%는 수동 큐에 둡니다. 첫 응답 시간 중앙값을 비교합니다."
+      ],
+      "kpi": [
+        "Median first reply time on billing tickets",
+        "결제 티켓 첫 응답 시간 중앙값"
+      ],
+      "guardrail": [
+        "Reopen rate and refund rate must not rise",
+        "재오픈율과 환불율 상승 금지"
+      ],
+      "evidence": {
+        "audit": [
+          "support-first-response",
+          "macro-coverage"
+        ],
+        "reviewTopics": [
+          "support",
+          "pricing"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "chillio customer service",
+          "chillio support",
+          "chillio contact"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Show the money-back guarantee at checkout",
+        "결제 화면에 환불 보장 문구 노출"
+      ],
+      "body": [
+        "The my-chillio.com paywall already carries a 30-day money-back guarantee message, but it sits below the plan choice where a hesitant buyer may never see it. The paywall also offers a 1-week trial followed by a regular price.",
+        "my-chillio.com 결제 화면에는 30일 환불 보장 문구가 이미 있지만, 망설이는 구매자가 보지 못할 수 있는 플랜 선택 아래에 있습니다. 결제 화면은 1주 체험 뒤 정가 결제 구조도 함께 안내합니다."
+      ],
+      "hypothesis": [
+        "Showing the 30-day money-back guarantee next to the plan button lifts paywall-to-trial starts and lowers early cancellations.",
+        "플랜 버튼 옆에 30일 환불 보장을 표시하면 결제 화면→체험 시작 전환율이 오르고 초기 해지가 줄어듭니다."
+      ],
+      "test": [
+        "A/B test on web paywall visitors for 3 weeks: control sees the current layout, variant sees the guarantee line under the call to action. Measure paywall-to-trial start rate.",
+        "3주 동안 웹 결제 화면 방문자를 A/B로 나눠 대조군은 현재 화면, 실험군은 버튼 아래 보장 문구를 봅니다. 결제 화면→체험 시작 전환율을 측정합니다."
+      ],
+      "kpi": [
+        "Paywall-to-trial start rate",
+        "결제 화면→체험 시작 전환율"
+      ],
+      "guardrail": [
+        "Refund rate must not increase and the guarantee terms must stay exact",
+        "환불율 상승 금지 및 보장 조건 문구 정확 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "paywall-trust-copy",
+          "guarantee-visibility"
+        ],
+        "reviewTopics": [
+          "trust",
+          "pricing"
+        ],
+        "pages": [
+          1,
+          2
+        ],
+        "keywords": [
+          "is chillio legit",
+          "chillio review",
+          "chillio refund policy"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "AI-drafted replies on one and two star reviews",
+        "1~2점 리뷰에 AI 답변 초안 적용"
+      ],
+      "body": [
+        "Chillio reviews live on two stores: 4.59 from 6,430 ratings on the US App Store and 4.3 from 418 reviews on Google Play (checked 2026-12-26). Answering each review by hand across two stores does not scale, and unanswered low-star reviews stay visible to new buyers.",
+        "Chillio 리뷰는 두 스토어에 나뉘어 있습니다. 미국 앱스토어 4.59점(6,430개), 구글플레이 4.3점(418개)입니다(2026-12-26 확인). 두 스토어의 리뷰를 모두 손으로 답하는 일은 확장되지 않고, 답변이 없는 저별점 리뷰는 신규 구매자에게 계속 보입니다."
+      ],
+      "hypothesis": [
+        "AI-drafted replies reviewed by a human raise the reply rate within 48 hours and match manual replies on tone.",
+        "사람이 검토하는 AI 답변 초안을 쓰면 48시간 내 답변율이 올라가고 톤 품질은 수동 답변과 같아집니다."
+      ],
+      "test": [
+        "For 4 weeks alternate new 1–2 star reviews between AI-drafted and manual replies, and have a second team member score tone blind on a 1–5 scale.",
+        "4주 동안 신규 1~2점 리뷰를 AI 초안과 수동 답변으로 번갈아 처리하고, 다른 팀원이 톤을 블라인드로 1~5점 평가합니다."
+      ],
+      "kpi": [
+        "Reply rate within 48 hours and blind tone score",
+        "48시간 내 답변율과 블라인드 톤 점수"
+      ],
+      "guardrail": [
+        "Average store rating must not drop and no reply may disclose account data",
+        "스토어 평균 별점 하락 금지 및 계정 정보 노출 금지"
+      ],
+      "evidence": {
+        "audit": [
+          "reputation-response-time"
+        ],
+        "reviewTopics": [
+          "support",
+          "trust"
+        ],
+        "keywords": [
+          "chillio reviews",
+          "chillio rating",
+          "chillio app review"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Offer pause or downgrade when users cancel",
+        "해지 의사 시 일시정지·다운그레이드 제안"
+      ],
+      "body": [
+        "The public Play review mentions a $79.99 annual-style subscription charge after a cancellation attempt, which suggests the cancel path offers little between staying and leaving. A save offer gives price-sensitive subscribers a middle option.",
+        "공개 구글플레이 리뷰에는 해지 시도 후 $79.99 구독료가 청구됐다는 내용이 있어, 해지 경로가 잔류와 이탈 사이의 선택지를 거의 주지 않는 것으로 보입니다. 세이브 오퍼는 가격에 민감한 구독자에게 중간 선택지를 줍니다."
+      ],
+      "hypothesis": [
+        "Offering a pause or a cheaper plan at the moment of cancellation raises saved subscriptions without increasing complaint volume.",
+        "해지 시점에 일시정지나 저렴한 플랜을 제안하면 불만 증가 없이 유지되는 구독이 늘어납니다."
+      ],
+      "test": [
+        "A/B test for 4 weeks on users who open the cancel flow: control sees the current flow, variant sees a pause option and a downgrade option. Measure saved subscriptions per 100 cancel intents.",
+        "해지 화면을 여는 사용자를 4주 동안 A/B로 나눠 대조군은 현재 흐름, 실험군은 일시정지·다운그레이드 선택지를 봅니다. 해지 의사 100건당 유지된 구독 수를 측정합니다."
+      ],
+      "kpi": [
+        "Saved subscriptions per 100 cancel intents",
+        "해지 의사 100건당 유지된 구독 수"
+      ],
+      "guardrail": [
+        "Refund requests and support contacts about billing must not rise",
+        "환불 요청과 결제 관련 고객지원 문의 증가 금지"
+      ],
+      "evidence": {
+        "audit": [
+          "cancel-flow",
+          "save-offer"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "support"
+        ],
+        "keywords": [
+          "chillio cancel subscription",
+          "chillio price",
+          "chillio plans"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "chillio|kiss my apps|chi app"
+    },
+    {
+      "id": "habit",
+      "name": [
+        "Habit tracker",
+        "습관 트래커"
+      ],
+      "color": "#3175e8",
+      "match": "habit tracker|habit app|habit|streak|tracker"
+    },
+    {
+      "id": "selfcare",
+      "name": [
+        "Self-care & wellbeing",
+        "셀프케어·웰빙"
+      ],
+      "color": "#7b72ca",
+      "match": "self care|self-care|wellbeing|wellness|mental|mood|emotion|anxiety"
+    },
+    {
+      "id": "routine",
+      "name": [
+        "Planner & routine",
+        "플래너·루틴"
+      ],
+      "color": "#d0944e",
+      "match": "planner|routine|schedule|daily plan|to-do|todo|morning"
+    },
+    {
+      "id": "gamified",
+      "name": [
+        "Gamified companion",
+        "게이미피케이션 컴패니언"
+      ],
+      "color": "#a0aaba",
+      "match": "gamif|virtual pet|pet companion|tamagotchi|xp|coins|reward"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing, reviews & alternatives",
+        "가격·리뷰·대안"
+      ],
+      "color": "#b7c0cd",
+      "match": "price|pricing|cost|free|refund|cancel|review|alternative|vs|instead"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other queries",
+        "기타 검색"
+      ],
+      "color": "#c9d1db",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "habit",
+    "selfcare",
+    "routine",
+    "gamified",
+    "pricing",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

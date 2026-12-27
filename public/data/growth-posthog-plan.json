@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://job-sea.com/jobs/kiss-my-apps-senior-lead-operations-manager-kiss-my-apps",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "paywall_view",
+      "Web paywall screen becomes visible",
+      "client",
+      "plan_offer,trial_length,locale"
+    ],
+    [
+      "trial_started",
+      "User starts a 1-week trial",
+      "server",
+      "plan_id,trial_days,source"
+    ],
+    [
+      "trial_reminder_sent",
+      "Trial-ending reminder email or push delivered",
+      "server",
+      "channel,hours_before_charge,variant"
+    ],
+    [
+      "subscription_charged",
+      "Recurring charge succeeds",
+      "server",
+      "plan_id,amount,currency,period"
+    ],
+    [
+      "cancel_requested",
+      "User opens the cancel or refund flow",
+      "client",
+      "reason_code,tenure_days,plan_id"
+    ],
+    [
+      "refund_requested",
+      "Refund request submitted via support or store",
+      "server",
+      "reason_code,store,days_since_charge"
+    ],
+    [
+      "support_ticket_created",
+      "New ticket enters the support inbox",
+      "server",
+      "intent,channel,priority"
+    ],
+    [
+      "support_first_reply",
+      "First human reply sent on a ticket",
+      "server",
+      "minutes_to_reply,intent,automation_used"
+    ],
+    [
+      "review_reply_sent",
+      "Reply posted to an App Store or Play review",
+      "server",
+      "store,stars,draft_source"
+    ],
+    [
+      "automation_run",
+      "n8n or Make workflow finishes a run",
+      "server",
+      "workflow_id,status,items_processed,minutes_saved"
+    ],
+    [
+      "okr_kr_updated",
+      "Key result progress value updated",
+      "server",
+      "objective_id,kr_id,owner,confidence"
+    ],
+    [
+      "weekly_ops_report_sent",
+      "Weekly KPI digest posted to Slack",
+      "server",
+      "report_id,recipients,variance_flags"
+    ]
+  ]
+}

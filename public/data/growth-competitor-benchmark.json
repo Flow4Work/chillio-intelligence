@@ -1,0 +1,127 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Chillio",
+      "domain": "my-chillio.com",
+      "visits": 58710,
+      "mom": -34.35,
+      "search": 25.9,
+      "direct": 16.2,
+      "source": "https://vaneform.com/e/get-chillio-app",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Finch",
+      "domain": "finchcare.com",
+      "visits": 1120000,
+      "mom": 140.02,
+      "search": 33.5,
+      "direct": 38.9,
+      "source": "https://vaneform.com/e/finchcare-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Self-care pet app: completing daily self-care goals keeps a virtual finch happy; the closest analogue to Chillio's pet + habit loop (site claims 5.0 / 500k+ ratings)."
+    },
+    {
+      "name": "The Fabulous",
+      "domain": "thefabulous.co",
+      "visits": 2150000,
+      "mom": 10.38,
+      "search": 3.5,
+      "direct": 7.7,
+      "source": "https://vaneform.com/e/thefabulous-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Behavioural-science daily routine and habit builder driven through its own paid web funnel (display + social heavy traffic mix)."
+    },
+    {
+      "name": "Habitica",
+      "domain": "habitica.com",
+      "visits": 1640000,
+      "mom": -2.89,
+      "search": 9.7,
+      "direct": 83,
+      "source": "https://vaneform.com/e/habitica-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Gamified habit tracker that turns tasks into an RPG with avatars, parties and quests; mostly returning/direct traffic."
+    },
+    {
+      "name": "Routinery",
+      "domain": "routinery.app",
+      "visits": 124420,
+      "mom": 8.72,
+      "search": 52.4,
+      "direct": 37.1,
+      "source": "https://vaneform.com/e/routinery-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Step-by-step routine timer app (site claims 5M+ downloads) with a Korea-heavy audience and a paid web planner."
+    },
+    {
+      "name": "Structured",
+      "domain": "structured.app",
+      "visits": 357480,
+      "mom": -21.97,
+      "search": 27.2,
+      "direct": 63.6,
+      "source": "https://vaneform.com/e/structured-app",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Visual daily planner that merges tasks into one timeline (site claims 15M+ downloads, 500K+ pro users)."
+    },
+    {
+      "name": "Habitify",
+      "domain": "habitify.me",
+      "visits": 159770,
+      "mom": -1.87,
+      "search": 17.4,
+      "direct": 75,
+      "source": "https://vaneform.com/e/habitify-me",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Cross-platform habit tracker with a free tier, annual Premium and a one-time lifetime option."
+    },
+    {
+      "name": "Streaks",
+      "domain": "streaksapp.com",
+      "visits": 9250,
+      "mom": -73.95,
+      "search": 32.9,
+      "direct": 39.4,
+      "source": "https://vaneform.com/e/streaksapp-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Apple-only habit tracker and to-do list (site: 4.8, 67,000+ ratings; Apple Design Award winner)."
+    },
+    {
+      "name": "Forest",
+      "domain": "forestapp.cc",
+      "visits": 809150,
+      "mom": -7.19,
+      "search": 62.8,
+      "direct": 31,
+      "source": "https://vaneform.com/e/forestapp-cc",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Gamified focus app that grows a tree while you stay off your phone; adjacent to Chillio's gamified productivity angle rather than a habit tracker."
+    },
+    {
+      "name": "Tody",
+      "domain": "todyapp.com",
+      "visits": 12540,
+      "mom": 8.44,
+      "search": 67,
+      "direct": 23.7,
+      "source": "https://vaneform.com/e/todyapp-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Cleaning schedule app that tracks what was cleaned and whose turn it is; directly overlaps Chillio's household-cleaning funnel (site claims 2,000,000+ downloads, 41,000+ ratings)."
+    }
+  ]
+}

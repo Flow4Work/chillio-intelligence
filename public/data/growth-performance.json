@@ -1,0 +1,106 @@
+{
+  "collectedAt": "2026-12-26",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/get-chillio-app",
+  "crosscheck": "https://www.similarweb.com/website/my-chillio.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-11",
+      "visits": 58710,
+      "mom": -34.35
+    }
+  ],
+  "channels": [
+    [
+      "Display ads",
+      "디스플레이 광고",
+      39.4
+    ],
+    [
+      "Search",
+      "검색",
+      25.9
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      16.2
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      6.6
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      5.9
+    ],
+    [
+      "Social",
+      "소셜",
+      4
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0.9
+    ],
+    [
+      "Email",
+      "이메일",
+      0.7
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0.5
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      78.2
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      12.9
+    ],
+    [
+      "Germany",
+      "독일",
+      4.8
+    ],
+    [
+      "France",
+      "프랑스",
+      2.1
+    ],
+    [
+      "Canada",
+      "캐나다",
+      1.9
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 103,
+    "pagesPerVisit": 4.49,
+    "bounceRate": 49.83
+  },
+  "funnelSource": "https://job-sea.com/jobs/kiss-my-apps-senior-lead-operations-manager-kiss-my-apps",
+  "terms": "https://apps.apple.com/us/app/chillio-life-planner/id6748603301",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/my-chillio.com/overview/"
+  },
+  "targets": {
+    "visits": 100000,
+    "bounceRate": 32,
+    "referralAI": 8
+  },
+  "baselineVisits": 58710
+}

@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-12-26",
+  "source": "https://my-chillio.com",
+  "sourceRead": "2026-12-26T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 130000000,
+  "perkOpens": 250000,
+  "registeredUsers": 130000000,
+  "livePerks": 6430,
+  "monthlyVisitors": 58710,
+  "monthlyOpens": 0,
+  "catalogueCount": 9,
+  "top": [
+    [
+      "chillio",
+      2840
+    ],
+    [
+      "chillio app",
+      750
+    ],
+    [
+      "my chillio reviews",
+      240
+    ],
+    [
+      "chilio app",
+      440
+    ],
+    [
+      "chillio.ap",
+      140
+    ]
+  ],
+  "issues": [
+    {
+      "id": "positioning-mismatch",
+      "severity": "high",
+      "url": "https://my-chillio.com",
+      "title": "Web landing sells emotional wellbeing while the app and funnel sell a habit + cleaning planner",
+      "titleKo": "웹 랜딩은 \"정서적 웰빙\"을 팔고, 앱과 퍼널은 \"습관·청소 플래너\"를 판다",
+      "reproduce": "Open https://my-chillio.com logged out and read the H1, the \"What's included?\" list and the FAQ; then compare with the App Store / Google Play listing and the funnel upsell copy.",
+      "reproduceKo": "로그아웃 상태로 https://my-chillio.com 을 열어 대제목, \"What's included?\" 목록, FAQ를 읽고, 앱스토어·구글플레이 등록 문구 및 퍼널 업셀 문구와 비교한다.",
+      "observed": "Landing: \"Welcome to Chillio — A companion for your journey to wellbeing, emotional clarity, and balance\", with \"Self-awareness tools\", \"Energy & focus support\", \"Science-based strategies\", \"Small steps, real change\" and an FAQ about \"the program\" and CBT. The App Store/Google Play listing of the same brand says \"The Cutest Life Planning And Cleaning App\" (XP, coins, streaks, Chi the pet) and the funnel upsells add \"Chillio Cleaning Kit\", \"Voice-cat for household\", \"Smart AI Meal Planner\", \"Chi Scan\".",
+      "observedKo": "랜딩에는 \"Welcome to Chillio — 웰빙과 정서적 명료함, 균형을 위한 동반자\"와 \"자기인식 도구\", \"에너지·집중 지원\", \"과학 기반 전략\", \"작은 걸음, 실제 변화\"가 있고 FAQ는 \"프로그램\"과 CBT를 말한다. 같은 브랜드의 앱스토어·구글플레이 등록 문구는 \"The Cutest Life Planning And Cleaning App\"(XP·코인·연속 기록·펫 치)이고, 퍼널 업셀에는 \"Chillio Cleaning Kit\", \"Voice-cat for household\", \"Smart AI Meal Planner\", \"Chi Scan\"이 나온다.",
+      "impact": "Dissolves trust for first-time visitors and makes paid traffic inefficient: Vaneform attributes 39.4% of get-chillio.app visits to display ads and 5.9% to paid search, so mismatched expectations hit quiz completion and activation.",
+      "impactKo": "첫 방문자의 신뢰가 흔들리고 유료 유입 효율이 떨어진다. 베인폼 기준 get-chillio.app 방문의 39.4%가 디스플레이 광고, 5.9%가 유료 검색에서 오므로 기대 불일치가 퀴즈 완료율과 활성화를 깎는다.",
+      "recommendation": "Lead the web landing with the same promise as the store listing (routine planner with Chi, XP/streaks, household plans) or run two clearly separate variants (wellbeing vs. home routines) per traffic source and measure quiz completion per variant.",
+      "recommendationKo": "웹 랜딩의 첫 문장을 스토어 등록 문구와 같은 약속(치가 함께하는 루틴 플래너, XP·연속 기록, 집안일 계획)으로 맞추거나, 유입 채널별로 \"웰빙\"과 \"집안 루틴\" 두 버전을 명확히 분리해 운영하고 변형별 퀴즈 완료율을 측정한다.",
+      "screenshot": null
+    },
+    {
+      "id": "legal-entity-mismatch",
+      "severity": "high",
+      "url": "https://my-chillio.com",
+      "title": "Footer legal entity and support address differ from the app-store seller and app policies",
+      "titleKo": "푸터 법인·지원 이메일이 앱스토어 판매자 및 앱 약관과 서로 다르다",
+      "reproduce": "Scroll to the footer of https://my-chillio.com, open Terms & Conditions / Privacy Policy / Refund Policy PDFs, then compare with the seller name on the App Store and the policies linked from the listing (tou.my-chi.app, pp.my-chi.app).",
+      "reproduceKo": "https://my-chillio.com 푸터와 약관·개인정보·환불 PDF를 열고, 앱스토어 판매자명 및 등록 페이지에 링크된 약관(tou.my-chi.app, pp.my-chi.app)과 비교한다.",
+      "observed": "Footer: \"AppMomentum Inc, 8 THE GREEN STE R DOVER, DE 19901\", contact support@my-chillio.com; the PDFs are titled \"INT_Web_Terms of Use_My Chillio_AppMomentum Inc (24 April 2026)\". App Store / Google Play seller: \"COREMOVE LIMITED\". The app policies (tou.my-chi.app, pp.my-chi.app) name COREMOVE LIMITED, Arch. Makariou III 95, Nicosia, Cyprus, with support@my-chi.app and info@coremove.tech.",
+      "observedKo": "푸터는 \"AppMomentum Inc, 8 THE GREEN STE R DOVER, DE 19901\", 연락처는 support@my-chillio.com이고 PDF 제목도 \"INT_Web_Terms of Use_My Chillio_AppMomentum Inc (24 April 2026)\"이다. 앱스토어·구글플레이 판매자는 \"COREMOVE LIMITED\"이며, 앱 약관(tou.my-chi.app, pp.my-chi.app)은 키프로스 니코시아의 COREMOVE LIMITED, 연락처 support@my-chi.app / info@coremove.tech를 명시한다.",
+      "impact": "Three different legal identities (two entities, three support addresses) across store, web and policies create app-review and consumer-protection risk, slow down refund/chargeback disputes, and force support agents to triage between two mailboxes.",
+      "impactKo": "스토어·웹·약관에 법인이 두 개, 지원 주소가 세 개로 갈려 앱 심사·소비자보호 리스크가 생기고, 환불·차지백 분쟁 대응이 느려지며, 지원팀이 두 개의 메일함을 나눠 처리해야 한다.",
+      "recommendation": "State on the checkout and in the store listing which entity charges the card, use one support address everywhere, and have legal confirm the AppMomentum Inc web terms match the COREMOVE LIMITED app terms.",
+      "recommendationKo": "결제 화면과 스토어 등록 정보에 어느 법인이 카드를 청구하는지 명시하고, 지원 이메일을 한 곳으로 통일하며, AppMomentum Inc 웹 약관과 COREMOVE LIMITED 앱 약관이 일치하는지 법무 확인을 받는다.",
+      "screenshot": null
+    },
+    {
+      "id": "no-public-pricing",
+      "severity": "medium",
+      "url": "https://my-chillio.com",
+      "title": "No public price list on the web; price only appears after a quiz and gender question, and store prices differ",
+      "titleKo": "웹에는 공개 가격표가 없고, 성별 문항이 있는 퀴즈를 지나야 가격이 나오며 스토어 가격도 다르다",
+      "reproduce": "Open https://my-chillio.com logged out and look for any price or pricing link; click \"Get Started\" and read the first quiz screen; compare with the App Store description and the Google Play in-app purchase range.",
+      "reproduceKo": "로그아웃 상태로 https://my-chillio.com 을 열어 가격이나 요금제 링크가 있는지 찾아보고, \"Get Started\"를 눌러 첫 퀴즈 화면을 확인한 뒤 앱스토어 설명·구글플레이 인앱 구매 범위와 비교한다.",
+      "observed": "The landing has no pricing section or pricing link. \"Get Started\" goes to /main (\"Leave procrastination behind…\") and then /main/1: \"Start your journey · 2 minute quiz — Select your gender to begin\". List prices were found only in the App Store description ($19.99/month, $39.99 every 3 months, $89.99/year); Google Play shows \"In-app purchases $7.99 - $69.99 per item\". The funnel copy mentions a \"1-Week Trial\", intro discount, countdown timers and a 30-day money-back guarantee.",
+      "observedKo": "랜딩에는 가격 섹션도 요금제 링크도 없다. \"Get Started\"는 /main(\"미루기를 버리고…\")을 거쳐 /main/1 \"Start your journey · 2분 퀴즈 — 성별을 선택하세요\"로 이어진다. 가격은 앱스토어 설명(월 $19.99, 3개월 $39.99, 연 $89.99)에서만 확인됐고 구글플레이는 \"인앱 구매 $7.99~$69.99(품목당)\"을 표시한다. 퍼널 문구에는 \"1주 체험\", 첫 결제 할인, 카운트다운, 30일 환불 보장이 있다.",
+      "impact": "Price-sensitive visitors and reviewers cannot compare plans before handing over an email, and the gap between the store grid and the quiz-specific intro pricing makes billing questions and refund requests harder to answer consistently.",
+      "impactKo": "가격을 먼저 보려는 방문자와 리뷰어가 이메일을 넘기기 전에는 요금제를 비교할 수 없고, 스토어 요금표와 퀴즈별 첫 결제가가 달라 결제 문의·환불 응대가 일관되기 어렵다.",
+      "recommendation": "Publish a crawlable pricing/FAQ block with the plan grid, trial terms and refund conditions, and keep store and web price points as one source of truth the support team can quote.",
+      "recommendationKo": "요금제 표·체험 조건·환불 조건을 담은 크롤링 가능한 가격/FAQ 블록을 공개하고, 스토어와 웹 가격을 지원팀이 그대로 인용할 수 있는 단일 기준으로 관리한다.",
+      "screenshot": null
+    },
+    {
+      "id": "token-in-url",
+      "severity": "medium",
+      "url": "https://my-chillio.com",
+      "title": "First page load redirects to a URL carrying a long customToken JWT",
+      "titleKo": "첫 페이지 로드 시 긴 customToken JWT가 붙은 주소로 이동한다",
+      "reproduce": "Open https://my-chillio.com in a fresh browser tab and watch the address bar; then click \"Get Started\" and \"Continue\".",
+      "reproduceKo": "새 브라우저 탭에서 https://my-chillio.com 을 열어 주소창을 확인한 뒤, \"Get Started\"와 \"Continue\"를 눌러 본다.",
+      "observed": "The page redirects to https://my-chillio.com/?customToken=eyJhbGciOiJSUzI1NiIs... (a Google service-account style signed JWT, several hundred characters) and every subsequent step keeps the parameter: /main?customToken=…, /main/1?customToken=….",
+      "observedKo": "페이지가 https://my-chillio.com/?customToken=eyJhbGciOiJSUzI1NiIs... (수백 자 길이의 구글 서비스 계정 형식 서명 JWT)로 이동하며, 이후 단계도 /main?customToken=…, /main/1?customToken=… 처럼 파라미터를 계속 달고 다닌다.",
+      "impact": "A signed token in the URL can leak through analytics tags (the page loads gtag AW-17338882440 and its own pixel scripts), referrer headers, shared links and screenshots, and it makes every funnel URL unshareable.",
+      "impactKo": "서명된 토큰이 URL에 노출되면 분석 태그(gtag AW-17338882440 및 자체 픽셀 스크립트)와 리퍼러, 공유 링크, 스크린샷을 통해 유출될 수 있고, 모든 퍼널 URL이 공유 불가능해진다.",
+      "recommendation": "Exchange the token for an httpOnly cookie session and strip it from the address bar, and audit GTM/pixel configuration for URL-based parameters.",
+      "recommendationKo": "토큰을 httpOnly 쿠키 세션으로 교환한 뒤 주소창에서 제거하고, GTM·픽셀 설정이 URL 파라미터를 수집하지 않는지 점검한다.",
+      "screenshot": null
+    },
+    {
+      "id": "unsourced-science-claims",
+      "severity": "low",
+      "url": "https://my-chillio.com",
+      "title": "Science and outcome claims in the FAQ and funnel have no cited sources",
+      "titleKo": "FAQ와 퍼널의 과학·효과 문구에 출처가 없다",
+      "reproduce": "Read the FAQ on https://my-chillio.com and the funnel copy on /main; look for any citation or methodology link.",
+      "reproduceKo": "https://my-chillio.com 의 FAQ와 /main 퍼널 문구를 읽고 인용이나 방법론 링크가 있는지 찾는다.",
+      "observed": "\"Is this approach backed by science? Yes. It's built on proven psychological principles like CBT and habit formation research\" and \"Many users begin to feel improvements within 1–2 weeks\" appear with no source. The funnel payload separately claims \"92% of users who stick with Chillio for over a month build a consistent routine\" and \"250,000+ people trust Chillio\".",
+      "observedKo": "\"이 접근은 과학에 근거하나요? 예. CBT와 습관 형성 연구 같은 검증된 심리학 원리에 기반합니다\", \"많은 사용자가 1~2주 안에 변화를 느낍니다\"라는 문구에 출처가 없다. 퍼널 데이터에는 별도로 \"한 달 이상 칠리오를 유지한 사용자의 92%가 꾸준한 루틴을 만든다\", \"25만 명 이상이 칠리오를 신뢰한다\"는 주장이 있다.",
+      "impact": "Unsubstantiated health-adjacent claims are a substantiation risk for App Store review and ad platforms, and they sit awkwardly beside Trustpilot's 344 one-star reviews out of 3,673.",
+      "impactKo": "건강 인접 문구를 입증 자료 없이 쓰면 앱 심사·광고 플랫폼에서 입증 책임 리스크가 있고, 트러스트파일럿 3,673건 중 1점 리뷰가 344건이라는 사실과 나란히 놓이면 신뢰도가 떨어진다.",
+      "recommendation": "Attach a methodology/sources note to each percentage or drop it, date the 92% and 250,000+ figures, and keep one consistent claim set across landing, funnel and store listings.",
+      "recommendationKo": "각 퍼센티지에 방법론·출처를 붙이거나 삭제하고, 92%·25만 명 수치에 기준일을 명시하며, 랜딩·퍼널·스토어가 같은 주장 세트를 쓰도록 통일한다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "users on Kiss My Apps platform",
+      "labelKo": "키스마이앱스 플랫폼 사용자",
+      "display": "130M+",
+      "value": 130000000,
+      "sourceUrl": "https://www.kissmyapps.com/",
+      "quote": "Users 130M+ · Apps that Succeeded on Our Platform 20+"
+    },
+    {
+      "label": "people trust Chillio",
+      "labelKo": "신뢰 사용자 수",
+      "display": "250,000+",
+      "value": 250000,
+      "sourceUrl": "https://my-chillio.com",
+      "quote": "250,000+ people trust Chillio (trust badge in the web-funnel upsell copy)"
+    },
+    {
+      "label": "App Store ratings",
+      "labelKo": "앱스토어 평가 수",
+      "display": "6.4K Ratings · 4.6",
+      "value": 6430,
+      "sourceUrl": "https://apps.apple.com/us/app/chillio-life-planner/id6748603301",
+      "quote": "6.4K Ratings 4.6 (iTunes lookup: averageUserRating 4.59, userRatingCount 6430)"
+    },
+    {
+      "label": "Trustpilot reviews",
+      "labelKo": "트러스트파일럿 리뷰 수",
+      "display": "3,673 reviews · TrustScore 4.2",
+      "value": 3673,
+      "sourceUrl": "https://www.trustpilot.com/review/my-chillio.com",
+      "quote": "Chillio — TrustScore 4.2, 3,673 reviews"
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "users on Kiss My Apps platform",
+    "registeredUsersKo": "키스마이앱스 플랫폼 사용자",
+    "perkOpensEn": "people trust Chillio",
+    "perkOpensKo": "신뢰 사용자 수",
+    "livePerksEn": "App Store ratings",
+    "livePerksKo": "앱스토어 평가 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}
